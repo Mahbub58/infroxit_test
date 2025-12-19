@@ -27,3 +27,8 @@ kotlin-js-store
 
 # Kotlin ignores
 .kotlin
+
+.idea/
+.gradle/
+build/
+
